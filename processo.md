@@ -36,7 +36,7 @@ Segundo o Scrum Guide 2020, a equipa Scrum é uma unidade coesa de profissionais
 
 A substituição do termo "papéis" por **"responsabilidades" (accountabilities)** no Scrum Guide 2020 elimina a rigidez de cargos e silos funcionais, focando toda a equipa na prestação coletiva de contas pela entrega de valor a cada Sprint. Em vez de criar divisões estritas de tarefas, este enquadramento garante a flexibilidade para acumular a gestão do produto ou do processo com a engenharia de software, permitindo que o Scrum Master e o Product Owner atuem em pleno como Developers na concepção do projecto sem qualquer conflito estrutural.
 
----1/01/2027
+---
 
 ### 3. Eventos (Actividade 3)
 
