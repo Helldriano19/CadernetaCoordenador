@@ -37,35 +37,4 @@ Segundo o Scrum Guide 2020, a equipa Scrum é uma unidade coesa de profissionais
 A substituição do termo "papéis" por **"responsabilidades" (accountabilities)** no Scrum Guide 2020 elimina a rigidez de cargos e silos funcionais, focando toda a equipa na prestação coletiva de contas pela entrega de valor a cada Sprint. Em vez de criar divisões estritas de tarefas, este enquadramento garante a flexibilidade para acumular a gestão do produto ou do processo com a engenharia de software, permitindo que o Scrum Master e o Product Owner atuem em pleno como Developers na concepção do projecto sem qualquer conflito estrutural.
 
 
----1/01/2027
 
-### 3. Eventos (Actividade 3)
-
-| Evento | Propósito | Participantes | Máximo (sprint de 1 mês) | Duração escolhida | O que sai |
-|---|---|---|---|---|---|
-| Sprint | Criar um incremento útil; contém os outros eventos | Toda a equipa | 1 mês | 4 dias | Incremento |
-| Sprint Planning | Decidir porquê, o quê e como | Toda a equipa | 8 horas | 30 minutos | Objectivo e Lista da Sprint |
-| Daily Scrum | Verificar o progresso e adaptar o plano | Developers | 15 minutos | 10 minutos, por escrito | Plano do dia e impedimentos |
-| Sprint Review | Mostrar o resultado e decidir o que vem a seguir | Equipa e partes interessadas | 4 horas | 20 minutos | Lista do Produto ajustada |
-| Retrospective | Melhorar a forma de trabalhar | Toda a equipa | 3 horas | 15 minutos | Acções de melhoria |
-
-**Justificação:** as sprints são curtas e a equipa tem apenas duas pessoas, por isso os eventos duram menos que o máximo. A reunião diária é escrita no ficheiro da sprint, porque nem sempre estamos disponíveis à mesma hora. Devido a problemas com as datas, as sprints finais foram encurtadas para cerca de 2 dias, para entregar a 10 de Janeiro.
-
----
-
-### 4. Objectivo do Produto e Definição de Pronto (Actividade 4)
-
-**Objectivo do Produto:** permitir ao coordenador de turno registar, acompanhar e consultar as ocorrências e medidas dos alunos num único local, com acesso protegido.
-
-**Objectivo da Sprint 1:** preparar o repositório e o quadro Kanban para organizar o trabalho do grupo. (Escrito depois da sprint.)
-
-**Definição de Pronto:** um item está pronto quando:
-- cumpre os critérios de aceitação;
-- foi revisto e aprovado pelo outro membro;
-- entrou na `main` através de um pull request;
-- se for código, foi testado e não impede o funcionamento do resto;
-- a documentação foi actualizada e a issue fechada.
-
-**Porque cada artefacto tem um compromisso:** o compromisso torna o progresso mensurável e transparente. A Lista do Produto tem o Objectivo do Produto, a Lista da Sprint tem o Objectivo da Sprint e o Incremento tem a Definição de Pronto.
-
-**Item que não cumpre a Definição de Pronto:** não faz parte do Incremento nem é apresentado como concluído na Review. Volta à Lista do Produto para ser reavaliado.
